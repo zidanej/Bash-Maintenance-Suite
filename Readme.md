@@ -112,5 +112,5 @@ Host Environment: Windows (Git Bash + CMD)
 
 📂 Author
 
-👤 Sibansu Dey
-🎓 CSE Student | Backend Developer | Project: Digital Wellbeing Companion - DigiDetox
+👤 Zidane jawed
+🎓 CSE Student(Data Science) | Backend Developer | Project: Digital Wellbeing Companion - DigiDetox
